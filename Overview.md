@@ -6,6 +6,7 @@ How does crafting work? Here are the basics.
 To Craft anything in [The Crafting Game] a user must first select the Category and Class they want to make. The Category defines how the item can be equipped. The Class defines the appearance, stat bounds, and allows developers to apply special perks.
 
 | Category | Class |
+| --- | --- |
 | Head | Half Helm |
 | Head | Full Helm |
 | Head | Ringlet |
