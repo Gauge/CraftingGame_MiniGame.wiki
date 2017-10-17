@@ -3,6 +3,17 @@ Most games in that incorporate crafting do it as an after thought. Most games ba
 How does crafting work? Here are the basics.
 
 * Categories and Classes
-To Craft anything in [The Crafting Game] a user must first select the Category and Class they want to make. The Category defines how the item can be equiped. The Class defines the appearance, stat bounds, and allows developers to apply special perks 
+To Craft anything in [The Crafting Game] a user must first select the Category and Class they want to make. The Category defines how the item can be equipped. The Class defines the appearance, stat bounds, and allows developers to apply special perks.
+
+|Category|Class|
+|Head|Half Helm|
+|Head|Full Helm|
+|Head|Ringlet|
+|Hand|Dagger|
+|Hand|Broadsword|
+|Hand|Bastard Sword|
 
 * Materials
+Do to the scope of this project i am limiting the materials to only metal
+
+following the 
