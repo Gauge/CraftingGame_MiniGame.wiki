@@ -16,6 +16,7 @@ To Craft anything in [The Crafting Game] a user must first select the Category a
 | Hand | Bastard Sword |
 
 * Materials
+
 Do to the scope of this project i am limiting the materials to only metal
 
 following the 
